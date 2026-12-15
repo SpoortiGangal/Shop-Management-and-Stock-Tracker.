@@ -1,0 +1,17 @@
+A4. Integration Map V1 – Five Course Areas
+
+Course Area| Where It Appears| Evidence in Project Web Technology| Frontend pages and forms| HTML, CSS, JavaScript/React Python Programming|
+Backend logic| Flask routes for product, purchase, sale and payment operations Database Management Systems (DBMS)| Data storage|
+MySQL tables for users, products, customers, suppliers, sales and purchases Software Engineering / System Analysis|
+Problem formulation and design| Stakeholder analysis, workflows, scope and risk analysis Data Analysis / Reporting| Dashboard and reports|
+Sales, purchases, stock, low-stock items and outstanding balances
+
+Theme-Specific Evidence – Rule-Checked Records Register
+
+Governing Rule / Check
+
+A sale must not reduce stock below zero. Available quantity must be checked before confirming a sale.
+
+Record| Governing Rule| Possible Incorrect Decision| System Response Product Stock Record|
+Check available quantity before confirming a sale| Sale may be accepted even when requested quantity exceeds available stock|
+Show an insufficient-stock message and ask the user to correct the quantity or record incoming stock first
