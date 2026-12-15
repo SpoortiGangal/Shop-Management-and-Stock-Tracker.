@@ -1,0 +1,26 @@
+A2. AS-IS and TO-BE Workflows
+
+AS-IS Workflow (Current Manual Process)
+
+The shopkeeper receives products from suppliers.
+Product quantities and purchase amounts are written in notebooks or separate records.
+When a sale is made, the sale and remaining stock may be updated manually.
+Customer credit sales and payments are recorded separately.
+Supplier dues and payments are tracked manually.
+The shopkeeper calculates stock, sales, and pending balances by checking the records.
+Errors or missed entries can cause incorrect stock or balance information.
+TO-BE Workflow (Proposed Digital Process)
+
+The shopkeeper logs in to the system.
+The dashboard provides access to products, customers, suppliers, sales, purchases, and reports.
+Products and their minimum stock levels are entered or updated.
+A purchase or incoming-stock entry increases the available quantity.
+A sales entry records the sale and decreases available quantity automatically.
+Customer payments and credit/debit transactions update the customer balance.
+Supplier purchases and payments update the amount payable to the supplier.
+The system checks stock levels and shows low-stock alerts.
+The shopkeeper reviews sales, purchases, stock, and outstanding-balance reports.
+Workflow Comparison
+
+AS-IS: Manual Process| TO-BE: Digital Process Records kept in notebooks| Records centralized in one system Stock updated manually| Stock updated automatically Credit/debit balances calculated manually| Balances updated through transactions Low stock noticed late| Low-stock alerts displayed Reports require manual calculation| Daily/monthly reports generated
+
