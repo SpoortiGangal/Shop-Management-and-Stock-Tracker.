@@ -1,0 +1,8 @@
+B1. Governing Rule in One Sentence
+
+Governing Rule: The system must confirm that sufficient stock is available before accepting a sale,
+and it must not allow the product's stock quantity to become negative.
+
+Record at Risk: Product stock record linked to a sales entry.
+
+The proposed system checks available quantity before confirming the transaction and updates stock only when the sale is valid.
