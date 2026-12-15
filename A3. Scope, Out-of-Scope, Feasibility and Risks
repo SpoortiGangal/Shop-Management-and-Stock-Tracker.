@@ -1,0 +1,35 @@
+A3. Scope, Out-of-Scope, Feasibility and Risks
+
+In Scope
+
+Login and basic user management.
+Product management: add, edit, delete and search products.
+Stock management and low-stock status.
+Incoming stock and purchase records.
+Customer details and transaction history.
+Sales recording with automatic stock reduction.
+Customer credit/debit and payment tracking.
+Supplier details and outstanding amounts.
+Reports for sales, purchases, stock and outstanding balances.
+Out of Scope for the First Version
+
+Barcode scanner and automatic barcode-based billing.
+Online payment gateway integration.
+Mobile application and cloud synchronization.
+Automatic SMS/WhatsApp payment reminders.
+Multi-branch or multi-store management.
+Advanced accounting and tax filing.
+Feasibility Analysis
+
+Technical Feasibility: HTML, CSS and JavaScript (or React) for frontend, Python Flask for backend, and MySQL for database.
+
+Operational Feasibility: The system is designed to be simple and user-friendly, with common shop tasks available through a dashboard.
+
+Economic Feasibility: The project uses commonly available development tools and technologies, making it feasible as a student prototype.
+
+Schedule Feasibility: Development can be completed module by module, starting with login, products, stock, customers, sales, purchases, balances and reports.
+
+Risk Analysis and Mitigation
+
+Risk| Mitigation Incorrect data entry| Required fields and input validation Stock or balance calculation errors| Consistent transaction rules and testing Unauthorized access| Login authentication Data loss| Regular database backups Difficulty using the system| Simple forms and instructions Project delay| Complete and test each module
+
